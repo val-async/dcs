@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Postgres cheat sheet</title>
+</head>
+
+<body>
+		<a href="../index.html">Home</a>
+	<div class="postgres">
+		<div class="installation">
+			<h2> commands </h2>
+			<p> brew install postgres </p>
+			<p> brew services start postgresql </p>
+		</div>
+
+		<div class="shell">
+			<p> psql postgres</p>
+			<p>Find port: <span> SHOW port;</span></p>
+			<p> Find current user: <span>SELECT current_user;</span></p>
+			<p> ALTER USER your_username WITH PASSWORD 'your_new_password'; </p>
+
+			<p> List Databases: \l (or \l+ for extra details like size and description).</p>
+			<p> Connect to Database: \c database_name.</p>
+			<p> List Tables: \dt (lists tables in the current schema).</p>
+			<p>Describe Table: \d table_name (shows columns, types, and indexes).</p>
+			<p>List Users/Roles: \du.</p>
+			<p>Show All Functions: \df.</p>
+			<p>Show All Views: \dv.</p>
+			<p>Quit psql: \q (or use exit in newer versions).</p>
+
+
+			<h2> query and shell helpers </h2>
+			<p>Expanded View: \x </p>
+			<p>Timing: \timing (toggles the display of how long each query takes).</p>
+			<p>Edit Query: \e (opens your current query buffer in a text editor like Vim or VS Code).</p>
+			<p>Command History: \s (shows your previous commands).</p>
+			<p> Help: \? (lists all backslash commands) or \h command_name (shows help for specific SQL
+				syntax).</p>
+
+			<h2>Data management</h2>	
+			<p>Import File: \i file_path (executes SQL commands from a file).</p>
+				<p>Export to File: \o file_path (sends the results of future queries to that file).</p>
+				<p>CSV Export: \copy table_name TO 'file.csv' WITH CSV HEADER.</p>
+				<p>Pro Tip: You can often add a + to these commands (e.g., \dt+ or \d+) to see more internal details like comments, persistence, and physical disk size. </p>
+
+		</div>
+	</div>
+</body>
+
+</html>
