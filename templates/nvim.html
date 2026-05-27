@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> nvim cheatsheet </title>
+</head>
+
+<body>
+	<a href="../index.html">Home</a>
+	<div class="nvim-container">
+		<p> kickstart nvim <a
+				href="https://github.com/nvim-lua/kickstart.nvim/blob/master/lua/kickstart/plugins/neo-tree.lua">
+				kickstart</a></p>
+		<p> mkdir -p ~/.config/nvim </p>
+		<p> touch ~/.config/nvim/init.lua </p>
+		<p> </p>
+	</div>
+
+	<div class="commands">
+
+		<p> mark all - :%y+ </p>
+		<p> new file : :enew </p>
+		<p> :messages </p>
+		<p></p>
+		<p>put into file, e.g messages </p>
+		<p> :put=excecute('messages') , single quotes important</p>
+		<p> </p>
+		<p> save new file :w new_name.txt</p>
+		<p> edir name :e new_name.txt</p>
+		<p> :!mv Untitled new_name.txt</p>
+		<p> :checkhealth</p>
+		<p> :TSUpdate</p>
+		<p></p>
+		<h3> Telescope </h3>
+		<p> :Telescope keymaps</p>
+		<p> :Telescope diagnostics</p>
+		<p> <c-q> = contrl q to enter quick fix window </p>
+		<p> yy yank err/warnig</p>
+
+		<p></p>
+		<h3> nerd font </h3>
+		<p>brew install --cask font-jetbrains-mono-nerd-font</p>
+		<p></p>
+		<h3>Neotree</h3>
+		<p> :Neotree toggle </p>
+		<p> a for new file, d to delete , H to show hidden files</p>
+		<p> </p>
+		<h3> Other </h3>
+		<p> :set filetype?</p>
+		<p> :set filetype=c</p>
+		<p> :echo &filetype - (in neotree)</p>
+		<p> :Tutor </p>
+	</div>
+
+</body>
+
+</html>

@@ -1,19 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Golang cheaetsheet</title>
 </head>
+
 <body>
     <span><a href="../index.html">Home</a></span>
     <h1>Golang</h1>
-     <section>
-        <p>go mod init  &lt module-name &gt  </p>
+    <section>
+        <p>go mod init &lt module-name &gt </p>
         <p> go run . </p>
         <p> go build </p>
         <p> go mod tidy </p>
+        <p>Go uses uff-8 encoding, so characters outside the vanilla ASCII char set are stored with more than a single
+            length
+            len() count bytes not characters</p>
+        <p> fmt.Println(len(“A”)) // 1</p>
+        <p> fmt.Println(len(“Y”)) // 2, gamma letter</p>
+        <p> To get accurate use this module</p>
+        <p> Import “unicode/utf8”</p>
+        <p> fmt.Println(utf8.RuneCountInString(“Y”)) //1 </p>
     </section>
-    
+
 </body>
+
 </html>
